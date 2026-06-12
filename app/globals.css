@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FAF7F2;
+  --olive: #3A4A3A;
+  --terracotta: #C05D3C;
+  --charcoal: #2A2A2A;
+  --gold: #B8924A;
+  --gold-light: #D4A96A;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-olive: var(--olive);
+  --color-terracotta: var(--terracotta);
+  --color-charcoal: var(--charcoal);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--terracotta);
+  color: white;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

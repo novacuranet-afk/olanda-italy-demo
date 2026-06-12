@@ -10,11 +10,10 @@ export default function Catering() {
   return (
     <section id="catering" className="relative py-24 md:py-40 overflow-hidden">
       {/* Background image */}
-      {/* PLATZHALTER - durch echtes Olanda-Catering/Geschenkbox-Foto ersetzen */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80&auto=format&fit=crop"
-          alt="Italienische Geschenkbox"
+          src="/images/catering.jpg"
+          alt="Olanda Italy Catering"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-[#2A2A2A]/75" />

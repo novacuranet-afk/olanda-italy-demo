@@ -7,10 +7,9 @@ export default function Hero() {
   return (
     <section id="hero" className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background image */}
-      {/* PLATZHALTER - durch echtes Olanda-Hintergrundbild ersetzen */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=1920&q=80&auto=format&fit=crop"
+          src="/images/hero.jpg"
           alt="Apulische Feinkost"
           className="w-full h-full object-cover object-center"
         />

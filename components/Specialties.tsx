@@ -8,27 +8,21 @@ const categories = [
     title: "Frische Käse",
     description:
       "Burrata, Mozzarella, Ricotta, Pecorino, Caciocavallo — wöchentlich direkt aus Apulien.",
-    // PLATZHALTER - durch echtes Olanda-Käse-Foto ersetzen
-    image:
-      "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600&q=80&auto=format&fit=crop",
+    image: "/images/kaese.jpg",
     tag: "Klassiker",
   },
   {
     title: "Puccia & Focaccia",
     description:
       "Das apulische Brot — knusprig, luftig, mit frischen Zutaten belegt. Täglich gebacken.",
-    // PLATZHALTER - durch echtes Olanda-Puccia-Foto ersetzen
-    image:
-      "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80&auto=format&fit=crop",
+    image: "/images/antipasti.jpg",
     tag: "Hausgemacht",
   },
   {
     title: "Panini & Pizze",
     description:
       "Belegte Brote und Pizze mit hochwertigen italienischen Zutaten — schnell, gut, authentisch.",
-    // PLATZHALTER - durch echtes Olanda-Panini-Foto ersetzen
-    image:
-      "https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?w=600&q=80&auto=format&fit=crop",
+    image: "/images/pizza.jpg",
     tag: "Imbiss",
   },
   {
@@ -44,18 +38,14 @@ const categories = [
     title: "Cannoli & Dolci",
     description:
       "Sizilianische Cannoli, Torronata und Süßigkeiten — für süße Momente.",
-    // PLATZHALTER - durch echtes Olanda-Cannoli-Foto ersetzen
-    image:
-      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80&auto=format&fit=crop",
+    image: "/images/cannoli.jpg",
     tag: "Dolce",
   },
   {
     title: "Weine & Spezialitäten",
     description:
       "Ausgewählte Süditalienische Weine, Olivenöl, Taralli, Nduja und weitere Feinkost.",
-    // PLATZHALTER - durch echtes Olanda-Wein/Feinkost-Foto ersetzen
-    image:
-      "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80&auto=format&fit=crop",
+    image: "/images/weine.jpg",
     tag: "Feinkost",
   },
 ];

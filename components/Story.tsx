@@ -62,12 +62,11 @@ export default function Story() {
             transition={{ duration: 0.8, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
-            {/* PLATZHALTER - durch echtes Olanda-Familienfoto oder Käserei-Bild ersetzen */}
             <div className="relative overflow-hidden aspect-[4/5]">
               <img
-                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=80&auto=format&fit=crop"
-                alt="Frische apulische Käsespezialitäten"
-                className="w-full h-full object-cover"
+                src="/images/story.jpg"
+                alt="Domenico und Nunzia — Olanda Italy"
+                className="w-full h-full object-cover object-top"
               />
               {/* Gold accent frame */}
               <div className="absolute -bottom-4 -right-4 w-full h-full border border-[#B8924A]/30 -z-10" />
